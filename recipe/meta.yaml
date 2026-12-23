@@ -4,7 +4,7 @@
 
 package:
   name: r-drc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   fn: drc_{{ version }}.tar.gz
