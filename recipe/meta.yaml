@@ -50,7 +50,7 @@ test:
 
 about:
   home: https://cran.r-project.org/web/packages/drc/index.html
-  license: GPL-2
+  license: GPL-2.0-only
   summary: |
     Analysis of dose-response data is made available through a suite of flexible and versatile
     model fitting and after-fitting functions.
